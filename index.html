@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PrimeWeb Solutions – Professional web design and development agency. We build high-performance websites that convert visitors into customers.">
+  <title>PrimeWeb Solutions | Web Design & Development Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ─── SPLASH ───────────────────────────────────────── -->
+  <div id="splash" role="status" aria-label="Loading PrimeWeb Solutions">
+    <div class="sp-wrap">
+      <div class="sp-mark">P</div>
+      <div class="sp-title">PRIMEWEB</div>
+      <div class="sp-sub">SOLUTIONS</div>
+      <div class="sp-divider"></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Back to Top -->
+  <button id="back-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ─── NAV ──────────────────────────────────────────── -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo" aria-label="PrimeWeb Solutions Home">
+        <div class="nav-logo-mark">P</div>
+        <div class="nav-logo-text"><span>Prime</span>Web Solutions</div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-primary"><span>Get Started</span></a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="#services"      onclick="closeMenu()">Services</a>
+    <a href="#portfolio"     onclick="closeMenu()">Portfolio</a>
+    <a href="#contact"       onclick="closeMenu()">Contact</a>
+    <a href="#contact" class="btn btn-primary" onclick="closeMenu()"><span>Get Started</span></a>
+  </div>
+
+  <!-- ─── HERO ─────────────────────────────────────────── -->
+  <section id="hero" aria-label="Hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="orb hero-glow-1" aria-hidden="true"></div>
+    <div class="orb hero-glow-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          Available for New Projects
+        </div>
+        <h1 class="hero-h1">
+          We Build Websites<br>
+          That <em class="grad-text">Convert</em>
+        </h1>
+        <p class="hero-sub">
+          PrimeWeb Solutions crafts high-performance, visually stunning websites
+          that turn visitors into loyal customers. From design to deployment — we handle it all.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>Start Your Project</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#portfolio" class="btn btn-outline">
+            <span>View Our Work</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      Scroll
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ─────────────────────────────────────── -->
+  <section id="services" class="section" aria-label="Our Services">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="services-header">
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-title">Services Built for <span class="grad-text">Real Results</span></h2>
+        <p class="section-sub">From concept to launch, we deliver solutions that look great and perform even better.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Web Design -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="service-title">Web Design</h3>
+          <p class="service-desc">Pixel-perfect designs that capture your brand's essence and leave a lasting impression on every visitor.</p>
+        </div>
+
+        <!-- Web Development -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">Clean, scalable code built on modern frameworks — fast, secure, and ready to grow with your business.</p>
+        </div>
+
+        <!-- E-Commerce -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          </div>
+          <h3 class="service-title">E-Commerce</h3>
+          <p class="service-desc">Powerful online stores with seamless checkout, secure payments, and inventory systems that drive sales.</p>
+        </div>
+
+        <!-- SEO -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><polyline points="8 11 11 8 14 11"/><line x1="11" y1="8" x2="11" y2="16"/></svg>
+          </div>
+          <h3 class="service-title">SEO Optimization</h3>
+          <p class="service-desc">Rank higher on search engines and drive organic traffic with proven on-page and technical SEO strategies.</p>
+        </div>
+
+        <!-- UI/UX -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3 class="service-title">UI/UX Design</h3>
+          <p class="service-desc">User-centered design that makes complex interactions intuitive, delightful, and conversion-focused.</p>
+        </div>
+
+        <!-- Maintenance -->
+        <div class="service-card fade-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M16.24 7.76a6 6 0 0 1 0 8.49M4.93 4.93a10 10 0 0 0 0 14.14M7.76 7.76a6 6 0 0 0 0 8.49"/></svg>
+          </div>
+          <h3 class="service-title">Maintenance & Support</h3>
+          <p class="service-desc">Keep your site fast, secure, and up-to-date with our ongoing maintenance packages and 24/7 support.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PORTFOLIO ─────────────────────────────────────── -->
+  <section id="portfolio" class="section" aria-label="Our Portfolio">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="portfolio-header">
+        <div>
+          <div class="section-tag">Our Work</div>
+          <h2 class="section-title">Our Latest <span class="grad-text">Live Project</span></h2>
+        </div>
+        <a href="#contact" class="btn btn-outline"><span>Work With Us</span></a>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <!-- PrimeHospitals.co -->
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-preview preview-hospital">
+            <div class="preview-inner">
+              <div class="phosp-nav">
+                <div class="phosp-logo">
+                  <div class="phosp-cross">+</div>
+                  <div class="phosp-brand"></div>
+                </div>
+                <div class="phosp-navlinks">
+                  <span class="active"></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="phosp-hero">
+                <div class="phosp-badge"></div>
+                <div class="phosp-h1-l"></div>
+                <div class="phosp-h1-l short"></div>
+                <div class="phosp-sub"></div>
+                <div class="phosp-btns">
+                  <div class="phosp-btn"></div>
+                  <div class="phosp-btn outline"></div>
+                </div>
+              </div>
+              <div class="phosp-services">
+                <div class="phosp-svc"><div class="phosp-svc-icon"></div><div class="phosp-svc-line"></div><div class="phosp-svc-line s"></div></div>
+                <div class="phosp-svc"><div class="phosp-svc-icon"></div><div class="phosp-svc-line"></div><div class="phosp-svc-line s"></div></div>
+                <div class="phosp-svc"><div class="phosp-svc-icon"></div><div class="phosp-svc-line"></div><div class="phosp-svc-line s"></div></div>
+                <div class="phosp-svc"><div class="phosp-svc-icon"></div><div class="phosp-svc-line"></div><div class="phosp-svc-line s"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <div class="portfolio-tags">
+              <span class="tag">Healthcare</span>
+              <span class="tag">Web Design</span>
+              <span class="tag">Web Development</span>
+            </div>
+            <h3 class="portfolio-name">PrimeHospitals.co</h3>
+            <p class="portfolio-desc">A professional hospital website built for PrimeHospitals — featuring service listings, doctor profiles, appointment booking, and a clean patient-first design.</p>
+            <a href="https://primehospitals.co" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:0.85rem;font-weight:600;color:var(--cyan);">
+              Visit Live Site
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─────────────────────────────────── -->
+  <section id="testimonials" class="section" aria-label="Client Testimonials">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="testi-header">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title">What Our <span class="grad-text">Clients Say</span></h2>
+        <p class="section-sub">Don't take our word for it — here's what the people we've worked with have to say.</p>
+      </div>
+
+      <!-- Live review cards injected here by JS -->
+
+      <div class="review-empty" style="text-align:center;padding:32px 0;color:var(--muted);font-size:0.95rem;">
+        No reviews yet — be the first to share your experience!
+      </div>
+
+      <div class="review-form-wrap">
+        <form id="review-form" class="review-form" novalidate>
+          <h3 class="review-form-title">Leave a Review</h3>
+
+          <div class="star-row">
+            <div id="starRating" class="star-rating">
+              <span data-val="1">★</span>
+              <span data-val="2">★</span>
+              <span data-val="3">★</span>
+              <span data-val="4">★</span>
+              <span data-val="5">★</span>
+            </div>
+            <span id="starLabel" class="star-label">Tap to rate</span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rv-name">Your Name</label>
+              <input type="text" id="rv-name" name="rv-name" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="rv-role">Role / Company <span style="color:var(--dim)">(optional)</span></label>
+              <input type="text" id="rv-role" name="rv-role" placeholder="CEO, Example Co.">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rv-msg">Your Review</label>
+            <textarea id="rv-msg" name="rv-msg" placeholder="Share your experience working with us…" required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">
+              <span>Submit Review</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+          <div id="review-success" class="form-success">✓ Thank you! Your review has been posted.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────── -->
+  <section id="contact" class="section" aria-label="Contact Us">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info fade-up">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Let's Build Something <span class="grad-text">Great</span></h2>
+          <p class="section-sub">Have a project in mind? Fill out the form and we'll get back to you within 24 hours.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-val">hello@primewebsolutions.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.19h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.93a16 16 0 0 0 6.06 6.06l1.8-1.8a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <div class="contact-item-val">+91 98765 43210</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-val">Bengaluru, India &nbsp;·&nbsp; Remote Worldwide</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Business Hours</div>
+                <div class="contact-item-val">Mon – Sat, 9am – 7pm IST</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form fade-up">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service…</option>
+                <option>Web Design</option>
+                <option>Web Development</option>
+                <option>E-Commerce</option>
+                <option>SEO Optimization</option>
+                <option>UI/UX Design</option>
+                <option>Maintenance & Support</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Project Budget</label>
+              <select id="budget" name="budget">
+                <option value="">Select a budget range…</option>
+                <option>Under ₹25,000</option>
+                <option>₹25,000 – ₹75,000</option>
+                <option>₹75,000 – ₹1,50,000</option>
+                <option>₹1,50,000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project, goals, and timeline…" required></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </div>
+            <div class="form-success" id="form-success">
+              ✓ Thank you! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:1.2rem">
+            <div class="nav-logo-mark">P</div>
+            <div class="nav-logo-text"><span>Prime</span>Web Solutions</div>
+          </div>
+          <p>Crafting high-performance websites and digital experiences that help businesses grow online — since 2021.</p>
+          <div class="footer-social">
+            <!-- Twitter/X -->
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <!-- GitHub -->
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#portfolio">Our Work</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="#services">Web Design</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">E-Commerce</a></li>
+            <li><a href="#services">SEO</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Legal</div>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 <span>PrimeWeb Solutions</span>. All rights reserved.</p>
+        <p class="footer-copy" style="color:var(--dim)">Designed & built with passion in India 🇮🇳</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── SCRIPTS ───────────────────────────────────────── -->
+  <script src="script.js"></script>
+</body>
+</html>
